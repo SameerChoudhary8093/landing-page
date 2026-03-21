@@ -207,23 +207,44 @@ export default function LandingPage() {
                   textTransform: 'uppercase',
                   color: '#CBD5E1',
                   marginTop: '9.75px',
+                  whiteSpace: 'nowrap',
                 }}
               >
                 INTERNATIONAL PLACEMENT
               </div>
             </div>
 
-            <p className="text-gray-300 mb-6">
-              2000+ SGVU students selected at packages of <span style={{ color: '#C1963F' }}>₹10 Lakh - ₹1.8 Crore*</span>
+            <p 
+              style={{
+                width: '605px',
+                height: '28px',
+                transform: 'rotate(0deg)',
+                opacity: 1,
+                top: '15.71px',
+                fontFamily: 'Lato',
+                fontWeight: 700,
+                fontStyle: 'Bold',
+                fontSize: '19.64px',
+                lineHeight: '27.49px',
+                letterSpacing: '0px',
+                verticalAlign: 'middle',
+                color: '#CBD5E1',
+                marginBottom: '24px',
+                position: 'relative'
+              }}
+            >
+              2000+ SGVU students selected at packages of <span style={{ color: '#C1963F', fontFamily: 'Lato', fontWeight: 700, fontStyle: 'Bold', fontSize: '19.64px', lineHeight: '27.49px', letterSpacing: '0px', verticalAlign: 'middle' }}>₹10 Lakh - ₹1.8 Crore*</span>
             </p>
 
-            <div className="flex items-center mb-6" style={{width: '671px', height: '86.41px', top: '307.86px', opacity: 1}}>
-              {/* Student Images */}
-              <div className="relative" style={{width: '204.25px', height: '86.41px'}}>
+            <div style={{width: '671px', height: '86.41171264648438px', transform: 'rotate(0deg)', opacity: 1, position: 'relative', marginTop: '23.57px'}}>
+              {/* Student Images Container */}
+              <div className="relative" style={{width: '671px', height: '86.41171264648438px'}}>
                 {/* Image 1 */}
                 <div className="absolute" style={{
-                  width: '78.56px',
-                  height: '78.56px',
+                  width: '78.55609893798828px',
+                  height: '78.55609893798828px',
+                  transform: 'rotate(0deg)',
+                  opacity: 1,
                   top: '7.86px',
                   borderRadius: '9818.53px',
                   border: '3.93px solid #C1963F',
@@ -232,14 +253,24 @@ export default function LandingPage() {
                   overflow: 'hidden',
                   zIndex: 3
                 }}>
-                  <img src="https://via.placeholder.com/78" alt="Student 1" className="w-full h-full object-cover" />
-                  <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-transparent text-white font-bold text-center" style={{fontSize: '14px', lineHeight: '21px', letterSpacing: '-0.28px', width: '60px'}}>1.8 CR</div>
+                  <img src="/Ishan Mathur.svg" alt="Student 1" className="w-full h-full object-cover" />
                 </div>
+                <div className="absolute text-white font-bold text-center" style={{
+                  fontSize: '14px',
+                  lineHeight: '21px',
+                  letterSpacing: '-0.28px',
+                  width: '60px',
+                  top: '92px',
+                  left: '0px',
+                  zIndex: 3
+                }}>1.8 CR</div>
                 
                 {/* Image 2 */}
                 <div className="absolute" style={{
-                  width: '78.56px',
-                  height: '78.56px',
+                  width: '78.55609893798828px',
+                  height: '78.55609893798828px',
+                  transform: 'rotate(0deg)',
+                  opacity: 1,
                   top: '7.86px',
                   left: '62.84px',
                   borderRadius: '9818.53px',
@@ -249,14 +280,24 @@ export default function LandingPage() {
                   overflow: 'hidden',
                   zIndex: 2
                 }}>
-                  <img src="https://via.placeholder.com/78" alt="Student 2" className="w-full h-full object-cover" />
-                  <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-transparent text-white font-bold text-center" style={{fontSize: '14px', lineHeight: '21px', letterSpacing: '-0.28px', width: '60px'}}>40 LPA</div>
+                  <img src="/Shobhit Poddar.svg" alt="Student 2" className="w-full h-full object-cover" />
                 </div>
+                <div className="absolute text-white font-bold text-center" style={{
+                  fontSize: '14px',
+                  lineHeight: '21px',
+                  letterSpacing: '-0.28px',
+                  width: '60px',
+                  top: '92px',
+                  left: '62.84px',
+                  zIndex: 2
+                }}>40 LPA</div>
                 
                 {/* Image 3 */}
                 <div className="absolute" style={{
-                  width: '78.56px',
-                  height: '78.56px',
+                  width: '78.55609893798828px',
+                  height: '78.55609893798828px',
+                  transform: 'rotate(0deg)',
+                  opacity: 1,
                   top: '7.86px',
                   left: '125.69px',
                   borderRadius: '9818.53px',
@@ -266,18 +307,25 @@ export default function LandingPage() {
                   overflow: 'hidden',
                   zIndex: 1
                 }}>
-                  <img src="https://via.placeholder.com/78" alt="Student 3" className="w-full h-full object-cover" />
-                  <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-transparent text-white font-bold text-center" style={{fontSize: '14px', lineHeight: '21px', letterSpacing: '-0.28px', width: '60px'}}>20 LPA</div>
+                  <img src="/Srijan Sah.svg" alt="Student 3" className="w-full h-full object-cover" />
                 </div>
+                <div className="absolute text-white font-bold text-center" style={{
+                  fontSize: '14px',
+                  lineHeight: '21px',
+                  letterSpacing: '-0.28px',
+                  width: '60px',
+                  top: '92px',
+                  left: '125.69px',
+                  zIndex: 1
+                }}>20 LPA</div>
               </div>
               
-              {/* Join them today button */}
-              <div className="ml-8" style={{
-                width: '103px',
-                height: '33px',
+              {/* JOIN THEM TODAY Button */}
+              <div style={{
+                position: 'absolute',
                 top: '30.63px',
                 left: '188.53px',
-                opacity: 1
+                zIndex: 4
               }}>
                 <button className="bg-[#0D244B] text-white px-4 py-2 rounded-full font-bold" style={{
                   width: '103px',
@@ -292,7 +340,7 @@ export default function LandingPage() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center'
-                }}>Join them today</button>
+                }}>JOIN THEM TODAY</button>
               </div>
             </div>
           </div>
@@ -700,7 +748,12 @@ export default function LandingPage() {
           <div>
             {/* Footer Logo */}
             <div className="w-40 h-12 bg-white/10 flex items-center justify-center mb-6 font-bold text-gray-300">Logo</div>
-            <p className="text-xs text-gray-400 leading-relaxed mb-6">Suresh Gyan Vihar University is a renowned institution recognized for its academic excellence, impactful research and 100% placement assistance.</p>
+            <p className="text-xs text-gray-400 leading-relaxed mb-6">Suresh Gyan Vihar University is a self-
+financed state university located in Jaipur,
+Rajasthan, India. In 2017, the university
+became the first private university in
+Rajasthan to be awarded an 'A' grade by
+NAAC.</p>
             <div className="flex gap-4">
               {/* Social Icons Placeholder */}
               <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-yellow-500 cursor-pointer transition">f</div>
